@@ -14,6 +14,7 @@ app.get('/', (req, res) => {
 });
 app.use(express.json())
 app.use(cors());
+app.use('/api',require("./routes/authRoutes"))
 app.listen(port, () => {
   console.log(`Example app listening on port ${port}`);
 });
