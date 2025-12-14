@@ -1,12 +1,12 @@
 The website wonder sweet is a full stack solution for sweet management it includes jwt login for users , admin, a deatiled page for customer to see sweets with price, quantity, and add to cart feature.
-the project can is scalable and has modern framworks and design.
+the project can is scalable and has modern framworks and design and a responsive design
 
 
 
 "My AI Usage"
 :Used Ai for frontend creation and testing purpose
 
-o Which AI tools you used used gemini
+o Which AI tools you used: used gemini
 
 o How you used them :I used gemini to get the deatil development strucutre, frontend design and running server tests
 
@@ -20,6 +20,15 @@ demo:
 <img width="804" height="454" alt="image" src="https://github.com/user-attachments/assets/eb028cfb-966e-43b9-9016-adecfb39b810" />
 
 <img width="1894" height="828" alt="image" src="https://github.com/user-attachments/assets/8de52e31-7172-44fb-b606-24ac05642092" />
+
+<img width="514" height="482" alt="image" src="https://github.com/user-attachments/assets/d19811f4-27f7-4c8e-8c3d-79b25f59f6ba" />
+
+<img width="536" height="713" alt="image" src="https://github.com/user-attachments/assets/a0b60b20-45c9-4356-988a-d5de8813aa9a" />
+
+<img width="514" height="482" alt="image" src="https://github.com/user-attachments/assets/0b07d325-cbc5-4ec9-b8ae-7f4a43cd5c47" />
+
+
+
 
 
 
