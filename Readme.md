@@ -1,6 +1,6 @@
 The website wonder sweet is a full stack solution for sweet management it includes jwt login for users , admin, a deatiled page for customer to see sweets with price, quantity, and add to cart feature.
 the project can is scalable and has modern framworks and design and a responsive design
-
+includes testing
 
 
 "My AI Usage"
@@ -26,6 +26,13 @@ demo:
 <img width="536" height="713" alt="image" src="https://github.com/user-attachments/assets/a0b60b20-45c9-4356-988a-d5de8813aa9a" />
 
 <img width="514" height="482" alt="image" src="https://github.com/user-attachments/assets/0b07d325-cbc5-4ec9-b8ae-7f4a43cd5c47" />
+
+<img width="551" height="713" alt="image" src="https://github.com/user-attachments/assets/197500eb-edb6-4c61-ba1d-440f019d4229" />
+
+
+testing
+<img width="1918" height="541" alt="image" src="https://github.com/user-attachments/assets/cc632fb9-c362-485d-b47b-bb42d6107a8d" />
+
 
 
 
